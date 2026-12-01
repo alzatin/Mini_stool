@@ -949,8 +949,8 @@
     },
     {
       "atomType": "CutLayout",
-      "x": 0.6912,
-      "y": 0.7381,
+      "x": 0.6891,
+      "y": 0.7679,
       "uniqueID": 1744404018630,
       "name": "Cut Layout",
       "ioValues": [
@@ -2316,8 +2316,8 @@
     },
     {
       "atomType": "CutOrient",
-      "x": 0.5742,
-      "y": 0.4673,
+      "x": 0.5791,
+      "y": 0.5208,
       "uniqueID": "id-820",
       "name": "Cut Orient",
       "ioValues": [
@@ -2329,21 +2329,11 @@
       "orientations": [
         {
           "downwardFaceIndex": 6,
-          "faceCount": 47,
-          "faceNormal": [
-            0,
-            1.11022302462516e-16,
-            -1
-          ]
+          "faceCount": 47
         },
         {
           "downwardFaceIndex": 3,
-          "faceCount": 38,
-          "faceNormal": [
-            1,
-            2.22044604925031e-16,
-            -4.93038065763131e-32
-          ]
+          "faceCount": 38
         },
         {
           "downwardFaceIndex": 3,
