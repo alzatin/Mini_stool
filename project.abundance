@@ -1043,8 +1043,8 @@
     },
     {
       "atomType": "Gcode",
-      "x": 0.8459,
-      "y": 0.8006,
+      "x": 0.8522,
+      "y": 0.7768,
       "uniqueID": "id-1125",
       "ioValues": [
         {
@@ -2127,8 +2127,8 @@
     },
     {
       "atomType": "Export",
-      "x": 0.8253,
-      "y": 0.1477,
+      "x": 0.8298,
+      "y": 0.3155,
       "uniqueID": "id-168",
       "ioValues": [
         {
@@ -2230,11 +2230,11 @@
       ],
       "orientations": [
         {
-          "downwardFaceIndex": 2,
-          "faceCount": 36,
+          "downwardFaceIndex": 6,
+          "faceCount": 47,
           "faceNormal": [
             0,
-            0,
+            1.11022302462516e-16,
             -1
           ]
         },
