@@ -949,8 +949,8 @@
     },
     {
       "atomType": "CutLayout",
-      "x": 0.6709,
-      "y": 0.744,
+      "x": 0.6912,
+      "y": 0.7381,
       "uniqueID": 1744404018630,
       "name": "Cut Layout",
       "ioValues": [
@@ -1015,8 +1015,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.507,
-      "y": 0.631,
+      "x": 0.528,
+      "y": 0.7321,
       "uniqueID": 1744404077436,
       "ioValues": [
         {
@@ -1043,8 +1043,8 @@
     },
     {
       "atomType": "Gcode",
-      "x": 0.8641,
-      "y": 0.7738,
+      "x": 0.8578,
+      "y": 0.7827,
       "uniqueID": "id-1125",
       "ioValues": [
         {
@@ -1078,8 +1078,8 @@
     },
     {
       "atomType": "Gcode",
-      "x": 0.736,
-      "y": 0.3512,
+      "x": 0.722,
+      "y": 0.25,
       "uniqueID": "id-1432",
       "ioValues": [
         {
@@ -2195,6 +2195,69 @@
       "partName": "Cut-layout"
     },
     {
+      "atomType": "CutLayout",
+      "x": 0.6197,
+      "y": 0.2262,
+      "uniqueID": "id-1745",
+      "name": "Cut Layout",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Sheet Width",
+          "ioValue": 60
+        },
+        {
+          "name": "Sheet Height",
+          "ioValue": 90,
+          "currentEquation": "90"
+        },
+        {
+          "name": "Part Padding",
+          "ioValue": 1
+        },
+        {
+          "name": "Orientations",
+          "ioValue": 12
+        },
+        {
+          "name": "Search Time (minutes)",
+          "ioValue": 2
+        }
+      ],
+      "placements": [
+        [
+          {
+            "id": 1,
+            "rotate": 180,
+            "translate": {
+              "x": 8.5,
+              "y": 10
+            }
+          },
+          {
+            "id": 2,
+            "rotate": 180,
+            "translate": {
+              "x": 8.420000076293945,
+              "y": 30
+            }
+          },
+          {
+            "id": 0,
+            "rotate": 150,
+            "translate": {
+              "x": 10.40085220336914,
+              "y": 50.40082550048828
+            }
+          }
+        ]
+      ],
+      "placementsVersion": 2
+    },
+    {
       "atomType": "Input",
       "x": 0.0254,
       "y": 0.1538,
@@ -2240,8 +2303,8 @@
     },
     {
       "atomType": "Color",
-      "x": 0.5025,
-      "y": 0.3229,
+      "x": 0.472,
+      "y": 0.4286,
       "uniqueID": "id-517",
       "ioValues": [
         {
@@ -2253,8 +2316,8 @@
     },
     {
       "atomType": "CutOrient",
-      "x": 0.6029,
-      "y": 0.3869,
+      "x": 0.5742,
+      "y": 0.4673,
       "uniqueID": "id-820",
       "name": "Cut Orient",
       "ioValues": [
@@ -2332,6 +2395,11 @@
       "ap2ID": "id-510"
     },
     {
+      "ap2Name": "geometry",
+      "ap1ID": "id-1745",
+      "ap2ID": "id-1432"
+    },
+    {
       "ap2Name": "height",
       "ap1ID": "id-477",
       "ap2ID": 1744381251698
@@ -2354,7 +2422,7 @@
     {
       "ap2Name": "geometry",
       "ap1ID": "id-820",
-      "ap2ID": "id-1432"
+      "ap2ID": "id-1745"
     }
   ],
   "unitsKey": "Inches",
