@@ -1078,8 +1078,8 @@
     },
     {
       "atomType": "Gcode",
-      "x": 0.722,
-      "y": 0.25,
+      "x": 0.7206,
+      "y": 0.2024,
       "uniqueID": "id-1432",
       "ioValues": [
         {
@@ -2211,8 +2211,7 @@
         },
         {
           "name": "Sheet Height",
-          "ioValue": 90,
-          "currentEquation": "90"
+          "ioValue": 90
         },
         {
           "name": "Part Padding",
