@@ -949,8 +949,8 @@
     },
     {
       "atomType": "CutLayout",
-      "x": 0.6712,
-      "y": 0.75,
+      "x": 0.6709,
+      "y": 0.744,
       "uniqueID": 1744404018630,
       "name": "Cut Layout",
       "ioValues": [
@@ -1015,8 +1015,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.5067,
-      "y": 0.6352,
+      "x": 0.507,
+      "y": 0.631,
       "uniqueID": 1744404077436,
       "ioValues": [
         {
@@ -1043,9 +1043,44 @@
     },
     {
       "atomType": "Gcode",
-      "x": 0.8522,
-      "y": 0.7768,
+      "x": 0.8641,
+      "y": 0.7738,
       "uniqueID": "id-1125",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Tool Size",
+          "ioValue": 0.25
+        },
+        {
+          "name": "Passes",
+          "ioValue": 1
+        },
+        {
+          "name": "Speed",
+          "ioValue": 1500
+        },
+        {
+          "name": "Cut Through",
+          "ioValue": 0
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "Mini_stool",
+          "currentEquation": "Mini_stool"
+        }
+      ],
+      "partName": "Mini_stool",
+      "sortDirection": "Left"
+    },
+    {
+      "atomType": "Gcode",
+      "x": 0.736,
+      "y": 0.3512,
+      "uniqueID": "id-1432",
       "ioValues": [
         {
           "name": "geometry",
@@ -2218,8 +2253,8 @@
     },
     {
       "atomType": "CutOrient",
-      "x": 0.6032,
-      "y": 0.3824,
+      "x": 0.6029,
+      "y": 0.3869,
       "uniqueID": "id-820",
       "name": "Cut Orient",
       "ioValues": [
@@ -2315,6 +2350,11 @@
       "ap2Name": "geometry",
       "ap1ID": "id-820",
       "ap2ID": 1744404018630
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-820",
+      "ap2ID": "id-1432"
     }
   ],
   "unitsKey": "Inches",
