@@ -949,8 +949,8 @@
     },
     {
       "atomType": "CutLayout",
-      "x": 0.6751,
-      "y": 0.7768,
+      "x": 0.68,
+      "y": 0.8185,
       "uniqueID": 1744404018630,
       "name": "Cut Layout",
       "ioValues": [
@@ -1043,8 +1043,8 @@
     },
     {
       "atomType": "Gcode",
-      "x": 0.8578,
-      "y": 0.7827,
+      "x": 0.8515,
+      "y": 0.8155,
       "uniqueID": "id-1125",
       "ioValues": [
         {
