@@ -1043,8 +1043,8 @@
     },
     {
       "atomType": "Gcode",
-      "x": 0.8561,
-      "y": 0.8274,
+      "x": 0.85,
+      "y": 0.7054,
       "uniqueID": "id-1125",
       "ioValues": [
         {
@@ -1057,8 +1057,7 @@
         },
         {
           "name": "Passes",
-          "ioValue": 20,
-          "currentEquation": "20"
+          "ioValue": 20
         },
         {
           "name": "Speed",
