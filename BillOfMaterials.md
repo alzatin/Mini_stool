@@ -9,9 +9,5 @@
 ## Cut from 1/2" ply
 |Part|Number Needed|
 |----|----------|
-|SideA|2|
-
-## Cut from 1/8" ply
-|Part|Number Needed|
-|----|----------|
 |bench top|1|
+|SideA|2|
