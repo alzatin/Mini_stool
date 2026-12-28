@@ -2,6 +2,16 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|#6 Screws|1|$0.00||
 |New Item|16|$0.00||
-|Total: |17|$0.00| |
+|#6 screw|8|$0.00||
+|Total: |24|$0.00| |
+
+## Cut from 1/2" ply
+|Part|Number Needed|
+|----|----------|
+|SideA|2|
+
+## Cut from 1/8" ply
+|Part|Number Needed|
+|----|----------|
+|bench top|1|

@@ -26,8 +26,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2739,
-      "y": 0.4514,
+      "x": 0.2347,
+      "y": 0.3894,
       "uniqueID": 1744381243719,
       "name": "stool top",
       "ioValues": [
@@ -108,8 +108,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.1538,
+          "x": 0.0176,
+          "y": 0.1065,
           "uniqueID": 1744404114131,
           "name": "width",
           "type": "number",
@@ -117,12 +117,63 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.2462,
+          "x": 0.0176,
+          "y": 0.1705,
           "uniqueID": 1744404133354,
           "name": "ply thick",
           "type": "number",
           "options": []
+        },
+        {
+          "atomType": "Part",
+          "x": 0.768,
+          "y": 0.3372,
+          "uniqueID": "id-2088",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Made By",
+              "ioValue": "Cut",
+              "currentEquation": "Cut"
+            },
+            {
+              "name": "Item Name",
+              "ioValue": "bench top",
+              "currentEquation": "bench top"
+            },
+            {
+              "name": "Material",
+              "ioValue": "1/8\" ply",
+              "currentEquation": "1/8\" ply"
+            },
+            {
+              "name": "Number Needed",
+              "ioValue": 1
+            },
+            {
+              "name": "Cost (USD)",
+              "ioValue": 0
+            },
+            {
+              "name": "Source Link",
+              "ioValue": ""
+            },
+            {
+              "name": "List Even If Unused",
+              "ioValue": false
+            }
+          ],
+          "BOMitem": {
+            "BOMitemName": "bench top",
+            "numberNeeded": 1,
+            "costUSD": 0,
+            "source": "",
+            "madeBy": "Cut",
+            "material": "1/8\" ply"
+          }
         }
       ],
       "allConnectors": [
@@ -137,9 +188,9 @@
           "ap2ID": 1744404101080
         },
         {
-          "ap2Name": "number or geometry",
+          "ap2Name": "geometry",
           "ap1ID": 1744404101080,
-          "ap2ID": 1744381243519
+          "ap2ID": "id-2088"
         },
         {
           "ap2Name": "diameter",
@@ -150,14 +201,19 @@
           "ap2Name": "height",
           "ap1ID": 1744404133354,
           "ap2ID": 1744404096940
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-2088",
+          "ap2ID": 1744381243519
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Molecule",
-      "x": 0.2557,
-      "y": 0.8005,
+      "x": 0.2567,
+      "y": 0.7683,
       "uniqueID": 1744381251698,
       "name": "bottom",
       "ioValues": [
@@ -346,8 +402,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0176,
+              "y": 0.1065,
               "uniqueID": 1744381432297,
               "name": "ply thick",
               "type": "number",
@@ -531,8 +587,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
+              "x": 0.0176,
+              "y": 0.1705,
               "uniqueID": 1744381917934,
               "name": "height",
               "type": "number",
@@ -665,7 +721,7 @@
               "ap2ID": 1744381900475
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Rotate",
@@ -693,8 +749,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.8,
-          "y": 0.5,
+          "x": 0.7533,
+          "y": 0.5076,
           "uniqueID": 1744382061378,
           "ioValues": [
             {
@@ -717,8 +773,8 @@
         },
         {
           "atomType": "Difference",
-          "x": 0.6,
-          "y": 0.5,
+          "x": 0.6293,
+          "y": 0.2503,
           "uniqueID": 1744382116287,
           "ioValues": [
             {
@@ -789,8 +845,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.5,
-          "y": 0.3,
+          "x": 0.502,
+          "y": 0.2051,
           "uniqueID": 1744403695741,
           "ioValues": [
             {
@@ -813,8 +869,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.1538,
+          "x": 0.0176,
+          "y": 0.1065,
           "uniqueID": 1744403707539,
           "name": "ply thick",
           "type": "number",
@@ -822,8 +878,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.2462,
+          "x": 0.0176,
+          "y": 0.1705,
           "uniqueID": 1744403784436,
           "name": "height",
           "type": "number",
@@ -831,8 +887,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.5,
-          "y": 0.7,
+          "x": 0.5213,
+          "y": 0.7613,
           "uniqueID": 1744403973709,
           "ioValues": [
             {
@@ -852,6 +908,108 @@
               "ioValue": 0
             }
           ]
+        },
+        {
+          "atomType": "Part",
+          "x": 0.6673,
+          "y": 0.3963,
+          "uniqueID": "id-2120",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Made By",
+              "ioValue": "Cut",
+              "currentEquation": "Cut"
+            },
+            {
+              "name": "Item Name",
+              "ioValue": "SideA",
+              "currentEquation": "SideA"
+            },
+            {
+              "name": "Material",
+              "ioValue": "1/2\" ply",
+              "currentEquation": "1/2\" ply"
+            },
+            {
+              "name": "Number Needed",
+              "ioValue": 1
+            },
+            {
+              "name": "Cost (USD)",
+              "ioValue": 0
+            },
+            {
+              "name": "Source Link",
+              "ioValue": ""
+            },
+            {
+              "name": "List Even If Unused",
+              "ioValue": false
+            }
+          ],
+          "BOMitem": {
+            "BOMitemName": "SideA",
+            "numberNeeded": 1,
+            "costUSD": 0,
+            "source": "",
+            "madeBy": "Cut",
+            "material": "1/2\" ply"
+          }
+        },
+        {
+          "atomType": "Part",
+          "x": 0.6427,
+          "y": 0.8413,
+          "uniqueID": "id-2130",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Made By",
+              "ioValue": "Cut",
+              "currentEquation": "Cut"
+            },
+            {
+              "name": "Item Name",
+              "ioValue": "SideA",
+              "currentEquation": "SideA"
+            },
+            {
+              "name": "Material",
+              "ioValue": "1/2\" ply",
+              "currentEquation": "1/2\" ply"
+            },
+            {
+              "name": "Number Needed",
+              "ioValue": 1
+            },
+            {
+              "name": "Cost (USD)",
+              "ioValue": 0
+            },
+            {
+              "name": "Source Link",
+              "ioValue": ""
+            },
+            {
+              "name": "List Even If Unused",
+              "ioValue": false
+            }
+          ],
+          "BOMitem": {
+            "BOMitemName": "SideA",
+            "numberNeeded": 1,
+            "costUSD": 0,
+            "source": "",
+            "madeBy": "Cut",
+            "material": "1/2\" ply"
+          }
         },
         {
           "atomType": "Equation",
@@ -890,9 +1048,9 @@
           "ap2ID": 1744381251154
         },
         {
-          "ap2Name": "Shape 6",
+          "ap2Name": "geometry",
           "ap1ID": 1744382116287,
-          "ap2ID": 1744382061378
+          "ap2ID": "id-2120"
         },
         {
           "ap2Name": "geometry",
@@ -935,8 +1093,18 @@
           "ap2ID": 1744403695741
         },
         {
-          "ap2Name": "Shape 3",
+          "ap2Name": "geometry",
           "ap1ID": 1744403973709,
+          "ap2ID": "id-2130"
+        },
+        {
+          "ap2Name": "Shape 6",
+          "ap1ID": "id-2120",
+          "ap2ID": 1744382061378
+        },
+        {
+          "ap2Name": "Shape 3",
+          "ap1ID": "id-2130",
           "ap2ID": 1744382061378
         },
         {
@@ -945,7 +1113,7 @@
           "ap2ID": 1744403695741
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "CutLayout",
@@ -1011,7 +1179,24 @@
           }
         ]
       ],
-      "placementsVersion": 2
+      "placementsVersion": 2,
+      "placedSizes": [
+        [
+          19,
+          19,
+          0
+        ],
+        [
+          15,
+          18,
+          0
+        ],
+        [
+          15,
+          18,
+          203.4173
+        ]
+      ]
     },
     {
       "atomType": "Assembly",
@@ -1064,6 +1249,10 @@
           "ioValue": 1500
         },
         {
+          "name": "Spindle RPM",
+          "ioValue": 20000
+        },
+        {
           "name": "Cut Through",
           "ioValue": 0
         },
@@ -1099,6 +1288,10 @@
           "ioValue": 1500
         },
         {
+          "name": "Spindle RPM",
+          "ioValue": 20000
+        },
+        {
           "name": "Cut Through",
           "ioValue": 0
         },
@@ -1113,8 +1306,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.237,
-      "y": 0.1732,
+      "x": 0.3053,
+      "y": 0.1634,
       "uniqueID": "id-155",
       "name": "Screws",
       "ioValues": [
@@ -1138,9 +1331,57 @@
           ]
         },
         {
+          "atomType": "Part",
+          "x": 0.2853,
+          "y": 0.5006,
+          "uniqueID": "id-2078",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Made By",
+              "ioValue": "Buy",
+              "currentEquation": "Buy"
+            },
+            {
+              "name": "Item Name",
+              "ioValue": "#6 screw",
+              "currentEquation": "#6 screw"
+            },
+            {
+              "name": "Material",
+              "ioValue": ""
+            },
+            {
+              "name": "Number Needed",
+              "ioValue": 1
+            },
+            {
+              "name": "Cost (USD)",
+              "ioValue": 0
+            },
+            {
+              "name": "Source Link",
+              "ioValue": ""
+            },
+            {
+              "name": "List Even If Unused",
+              "ioValue": false
+            }
+          ],
+          "BOMitem": {
+            "BOMitemName": "#6 screw",
+            "numberNeeded": 1,
+            "costUSD": 0,
+            "source": ""
+          }
+        },
+        {
           "atomType": "GitHubMolecule",
-          "x": 0.3,
-          "y": 0.2,
+          "x": 0.1373,
+          "y": 0.4172,
           "uniqueID": "id-356",
           "name": "-6-Wood-Screw-inches",
           "topLevel": false,
@@ -1319,9 +1560,18 @@
                       "ioValue": "__GEOMETRY_INPUT__"
                     },
                     {
+                      "name": "Made By",
+                      "ioValue": "Buy",
+                      "currentEquation": "Buy"
+                    },
+                    {
                       "name": "Item Name",
                       "ioValue": "New Item",
                       "currentEquation": "New Item"
+                    },
+                    {
+                      "name": "Material",
+                      "ioValue": ""
                     },
                     {
                       "name": "Number Needed",
@@ -1334,6 +1584,10 @@
                     {
                       "name": "Source Link",
                       "ioValue": ""
+                    },
+                    {
+                      "name": "List Even If Unused",
+                      "ioValue": false
                     }
                   ],
                   "BOMitem": {
@@ -1452,7 +1706,7 @@
                 "isLocal": false
               },
               "unitsKey": "MM",
-              "fileTypeVersion": 1
+              "fileTypeVersion": 1.1
             },
             {
               "atomType": "GitHubMolecule",
@@ -1486,8 +1740,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.1538,
+                  "x": 0.0176,
+                  "y": 0.1065,
                   "uniqueID": "id-347",
                   "name": "Geometry",
                   "type": "geometry",
@@ -1495,8 +1749,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.2462,
+                  "x": 0.0176,
+                  "y": 0.1705,
                   "uniqueID": "id-348",
                   "name": "Scale Factor",
                   "type": "number",
@@ -1692,7 +1946,7 @@
                 "isLocal": false
               },
               "unitsKey": "Unitless",
-              "fileTypeVersion": 1
+              "fileTypeVersion": 1.1
             }
           ],
           "allConnectors": [
@@ -1743,12 +1997,12 @@
             "isLocal": false
           },
           "unitsKey": "Inches",
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "GitHubMolecule",
-          "x": 0.5,
-          "y": 0.3,
+          "x": 0.5033,
+          "y": 0.292,
           "uniqueID": "id-437",
           "name": "Linear-Pattern",
           "ioValues": [
@@ -1805,8 +2059,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
+              "x": 0.0176,
+              "y": 0.1065,
               "uniqueID": "id-428",
               "name": "Number",
               "type": "number",
@@ -1814,8 +2068,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
+              "x": 0.0176,
+              "y": 0.1705,
               "uniqueID": "id-429",
               "name": "Geometry",
               "type": "geometry",
@@ -1853,8 +2107,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.3385,
+              "x": 0.0176,
+              "y": 0.2344,
               "uniqueID": "id-431",
               "name": "distX",
               "type": "number",
@@ -1862,8 +2116,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.4308,
+              "x": 0.0176,
+              "y": 0.2983,
               "uniqueID": "id-432",
               "name": "distY",
               "type": "number",
@@ -1871,8 +2125,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.5231,
+              "x": 0.0176,
+              "y": 0.3622,
               "uniqueID": "id-433",
               "name": "distZ",
               "type": "number",
@@ -2008,7 +2262,7 @@
             "isLocal": false
           },
           "unitsKey": "MM",
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Move",
@@ -2036,8 +2290,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.1538,
+          "x": 0.0176,
+          "y": 0.1065,
           "uniqueID": "id-480",
           "name": "height",
           "type": "number",
@@ -2119,8 +2373,13 @@
       "allConnectors": [
         {
           "ap2Name": "Geometry",
-          "ap1ID": "id-356",
+          "ap1ID": "id-2078",
           "ap2ID": "id-437"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-356",
+          "ap2ID": "id-2078"
         },
         {
           "ap2Name": "geometry",
@@ -2158,7 +2417,7 @@
           "ap2ID": "id-489"
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Export",
@@ -2254,56 +2513,393 @@
           }
         ]
       ],
-      "placementsVersion": 2
+      "placementsVersion": 2,
+      "placedSizes": [
+        [
+          19,
+          19,
+          0
+        ],
+        [
+          15,
+          18,
+          0
+        ],
+        [
+          15,
+          18,
+          203.4173
+        ]
+      ]
+    },
+    {
+      "atomType": "Molecule",
+      "x": 0.5,
+      "y": 0.9,
+      "uniqueID": "id-2073",
+      "name": "Fabrication",
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "FinishedDesign",
+          "x": 0.08,
+          "y": 0.5,
+          "uniqueID": "id-2075",
+          "name": "Finished Design"
+        },
+        {
+          "atomType": "PickParts",
+          "x": 0.27,
+          "y": 0.2,
+          "uniqueID": "id-2098",
+          "name": "Pick 1/8\" ply",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "madeBy": "Cut",
+          "material": "1/8\" ply"
+        },
+        {
+          "atomType": "CutOrient",
+          "x": 0.45,
+          "y": 0.2,
+          "uniqueID": "id-2101",
+          "name": "Cut Orient",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "orientations": [
+            {
+              "downwardFaceIndex": 6,
+              "faceCount": 47,
+              "faceNormal": [
+                0,
+                1.11022302462516e-16,
+                -1
+              ]
+            }
+          ],
+          "orientationsForHashed": 1
+        },
+        {
+          "atomType": "CutLayout",
+          "x": 0.6287,
+          "y": 0.1947,
+          "uniqueID": "id-2104",
+          "name": "Cut Layout",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Sheet Width",
+              "ioValue": 96
+            },
+            {
+              "name": "Sheet Height",
+              "ioValue": 48
+            },
+            {
+              "name": "Part Padding",
+              "ioValue": 0.4
+            },
+            {
+              "name": "Orientations",
+              "ioValue": 12
+            },
+            {
+              "name": "Search Time (minutes)",
+              "ioValue": 2
+            }
+          ],
+          "placements": [],
+          "placementsVersion": 2
+        },
+        {
+          "atomType": "Gcode",
+          "x": 0.81,
+          "y": 0.2,
+          "uniqueID": "id-2112",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Tool Size",
+              "ioValue": 0.125
+            },
+            {
+              "name": "Passes",
+              "ioValue": 1
+            },
+            {
+              "name": "Speed",
+              "ioValue": 1500
+            },
+            {
+              "name": "Spindle RPM",
+              "ioValue": 20000
+            },
+            {
+              "name": "Cut Through",
+              "ioValue": 0
+            },
+            {
+              "name": "Part Name",
+              "ioValue": "1/8\" ply parts",
+              "currentEquation": "1/8\" ply parts"
+            }
+          ],
+          "partName": "1/8\" ply parts",
+          "sortDirection": "Left"
+        },
+        {
+          "atomType": "PickParts",
+          "x": 0.27,
+          "y": 0.4,
+          "uniqueID": "id-2140",
+          "name": "Pick 1/2\" ply",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "madeBy": "Cut",
+          "material": "1/2\" ply"
+        },
+        {
+          "atomType": "CutOrient",
+          "x": 0.4467,
+          "y": 0.3894,
+          "uniqueID": "id-2143",
+          "name": "Cut Orient",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "orientations": [
+            {
+              "downwardFaceIndex": 3,
+              "faceCount": 38,
+              "faceNormal": [
+                1,
+                2.22044604925031e-16,
+                -4.93038065763131e-32
+              ]
+            },
+            {
+              "downwardFaceIndex": 3,
+              "faceCount": 32,
+              "faceNormal": [
+                0,
+                -1,
+                -1.11022302462516e-16
+              ]
+            }
+          ],
+          "orientationsForHashed": 2
+        },
+        {
+          "atomType": "CutLayout",
+          "x": 0.63,
+          "y": 0.4,
+          "uniqueID": "id-2146",
+          "name": "Cut Layout",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Sheet Width",
+              "ioValue": 24
+            },
+            {
+              "name": "Sheet Height",
+              "ioValue": 24
+            },
+            {
+              "name": "Part Padding",
+              "ioValue": 0.4
+            },
+            {
+              "name": "Orientations",
+              "ioValue": 12
+            },
+            {
+              "name": "Search Time (minutes)",
+              "ioValue": 2
+            }
+          ],
+          "placements": [
+            [
+              {
+                "id": 0,
+                "rotate": 270,
+                "translate": {
+                  "x": 9.5,
+                  "y": 8
+                }
+              }
+            ],
+            [
+              {
+                "id": 1,
+                "rotate": 90,
+                "translate": {
+                  "x": 9.5,
+                  "y": 8
+                }
+              }
+            ]
+          ],
+          "placementsVersion": 2,
+          "placedParts": "[[\"SideA\"],[\"SideA\"]]",
+          "placedSizes": [
+            [
+              15,
+              18,
+              0
+            ],
+            [
+              15,
+              18,
+              203.4173
+            ]
+          ]
+        },
+        {
+          "atomType": "Gcode",
+          "x": 0.81,
+          "y": 0.4,
+          "uniqueID": "id-2154",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Tool Size",
+              "ioValue": 0.125
+            },
+            {
+              "name": "Passes",
+              "ioValue": 1
+            },
+            {
+              "name": "Speed",
+              "ioValue": 1500
+            },
+            {
+              "name": "Spindle RPM",
+              "ioValue": 20000
+            },
+            {
+              "name": "Cut Through",
+              "ioValue": 0
+            },
+            {
+              "name": "Part Name",
+              "ioValue": "1/2\" ply parts",
+              "currentEquation": "1/2\" ply parts"
+            }
+          ],
+          "partName": "1/2\" ply parts",
+          "sortDirection": "Left"
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-2075",
+          "ap2ID": "id-2098"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-2075",
+          "ap2ID": "id-2140"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-2098",
+          "ap2ID": "id-2101"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-2101",
+          "ap2ID": "id-2104"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-2104",
+          "ap2ID": "id-2112"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-2140",
+          "ap2ID": "id-2143"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-2143",
+          "ap2ID": "id-2146"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-2146",
+          "ap2ID": "id-2154"
+        }
+      ],
+      "fileTypeVersion": 1.1,
+      "isFabrication": true,
+      "chains": [
+        {
+          "madeBy": "Cut",
+          "material": "1/8\" ply",
+          "atoms": [
+            "id-2098",
+            "id-2101",
+            "id-2104",
+            "id-2112"
+          ],
+          "made": "[[{\"atomType\":\"PickParts\",\"uniqueID\":\"id-2098\",\"name\":\"Pick 1/8\\\" ply\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"}],\"madeBy\":\"Cut\",\"material\":\"1/8\\\" ply\"},[\"id-2101\"],[\"id-2075\"]],[{\"atomType\":\"CutOrient\",\"uniqueID\":\"id-2101\",\"name\":\"Cut Orient\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"}]},[\"id-2104\"],[\"id-2098\"]],[{\"atomType\":\"CutLayout\",\"uniqueID\":\"id-2104\",\"name\":\"Cut Layout\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"},{\"name\":\"Sheet Width\",\"ioValue\":96},{\"name\":\"Sheet Height\",\"ioValue\":48},{\"name\":\"Part Padding\",\"ioValue\":0.4},{\"name\":\"Orientations\",\"ioValue\":12},{\"name\":\"Search Time (minutes)\",\"ioValue\":2}],\"placements\":[],\"placementsVersion\":2},[\"id-2112\"],[\"id-2101\"]],[{\"atomType\":\"Gcode\",\"uniqueID\":\"id-2112\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"},{\"name\":\"Tool Size\",\"ioValue\":0.125},{\"name\":\"Passes\",\"ioValue\":1},{\"name\":\"Speed\",\"ioValue\":1500},{\"name\":\"Spindle RPM\",\"ioValue\":20000},{\"name\":\"Cut Through\",\"ioValue\":0},{\"name\":\"Part Name\",\"ioValue\":\"1/8\\\" ply parts\",\"currentEquation\":\"1/8\\\" ply parts\"}],\"partName\":\"1/8\\\" ply parts\",\"sortDirection\":\"Left\"},[],[\"id-2104\"]]]"
+        },
+        {
+          "madeBy": "Cut",
+          "material": "1/2\" ply",
+          "atoms": [
+            "id-2140",
+            "id-2143",
+            "id-2146",
+            "id-2154"
+          ],
+          "made": "[[{\"atomType\":\"PickParts\",\"uniqueID\":\"id-2140\",\"name\":\"Pick 1/2\\\" ply\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"}],\"madeBy\":\"Cut\",\"material\":\"1/2\\\" ply\"},[\"id-2143\"],[\"id-2075\"]],[{\"atomType\":\"CutOrient\",\"uniqueID\":\"id-2143\",\"name\":\"Cut Orient\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"}]},[\"id-2146\"],[\"id-2140\"]],[{\"atomType\":\"CutLayout\",\"uniqueID\":\"id-2146\",\"name\":\"Cut Layout\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"},{\"name\":\"Sheet Width\",\"ioValue\":96},{\"name\":\"Sheet Height\",\"ioValue\":48},{\"name\":\"Part Padding\",\"ioValue\":0.4},{\"name\":\"Orientations\",\"ioValue\":12},{\"name\":\"Search Time (minutes)\",\"ioValue\":2}],\"placements\":[],\"placementsVersion\":2},[\"id-2154\"],[\"id-2143\"]],[{\"atomType\":\"Gcode\",\"uniqueID\":\"id-2154\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"},{\"name\":\"Tool Size\",\"ioValue\":0.125},{\"name\":\"Passes\",\"ioValue\":1},{\"name\":\"Speed\",\"ioValue\":1500},{\"name\":\"Spindle RPM\",\"ioValue\":20000},{\"name\":\"Cut Through\",\"ioValue\":0},{\"name\":\"Part Name\",\"ioValue\":\"1/2\\\" ply parts\",\"currentEquation\":\"1/2\\\" ply parts\"}],\"partName\":\"1/2\\\" ply parts\",\"sortDirection\":\"Left\"},[],[\"id-2146\"]]]"
+        }
+      ]
     },
     {
       "atomType": "Input",
-      "x": 0.0254,
-      "y": 0.1538,
+      "x": 0.0176,
+      "y": 0.1065,
       "uniqueID": "id-477",
       "name": "height",
       "options": []
     },
     {
-      "atomType": "Add-BOM-Tag",
-      "x": 0.4,
-      "y": 0.2,
-      "uniqueID": "id-510",
-      "name": "Add BOM Tag",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "Item Name",
-          "ioValue": "#6 Screws",
-          "currentEquation": "#6 Screws"
-        },
-        {
-          "name": "Number Needed",
-          "ioValue": 1
-        },
-        {
-          "name": "Cost (USD)",
-          "ioValue": 0
-        },
-        {
-          "name": "Source Link",
-          "ioValue": ""
-        }
-      ],
-      "BOMitem": {
-        "BOMitemName": "#6 Screws",
-        "numberNeeded": 1,
-        "costUSD": 0,
-        "source": ""
-      }
-    },
-    {
       "atomType": "Color",
-      "x": 0.472,
-      "y": 0.4286,
+      "x": 0.4527,
+      "y": 0.3025,
       "uniqueID": "id-517",
       "ioValues": [
         {
@@ -2381,7 +2977,7 @@
     {
       "ap2Name": "geometry",
       "ap1ID": "id-155",
-      "ap2ID": "id-510"
+      "ap2ID": "id-517"
     },
     {
       "ap2Name": "geometry",
@@ -2392,11 +2988,6 @@
       "ap2Name": "height",
       "ap1ID": "id-477",
       "ap2ID": 1744381251698
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-510",
-      "ap2ID": "id-517"
     },
     {
       "ap2Name": "Shape 4",
@@ -2415,6 +3006,6 @@
     }
   ],
   "unitsKey": "Inches",
-  "fileTypeVersion": 1,
-  "filetypeVersion": 1
+  "fileTypeVersion": 1.1,
+  "filetypeVersion": 1.1
 }
